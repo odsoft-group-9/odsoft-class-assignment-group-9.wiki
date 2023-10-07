@@ -25,7 +25,7 @@ Imagine the following scenario where the work from **feature** branch must be me
 
 <img src="https://github.com/odsoft-group-9/odsoft-class-assignment-group-9/assets/146241058/896513fe-10d2-4fbc-84e6-639fd29ba8e7" width="500">
 
-If the merge from **feature** into **dev** is not fast-forward, which means that there are conflicts, a new merge commit will be created on the **dev** branch acting as a node to connect the two branches. Assuming that this can happen n times through the development, the **dev** branch history can become a little "messy". The next image shows a 3 way merge from branch **feature** into branch **dev**. The merge commit is shown in blue.
+If the merge from **feature** into **dev** is not fast-forward, which means that there are conflicts, a new merge commit will be created on the **dev** branch acting as a node to connect the two branches. Assuming that this can happen n times through the development, the **dev** branch history can become a little "messy". The next image shows a three-way merge from branch **feature** into branch **dev**. The merge commit is shown in blue.
 
 <img src="https://github.com/odsoft-group-9/odsoft-class-assignment-group-9/assets/146241058/0f49cbe5-65e0-49df-941c-43457a08e41b" width="500">
 
