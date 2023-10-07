@@ -43,7 +43,7 @@ The last commands output a result, as shown in the next image.
 <img src="https://github.com/odsoft-group-9/odsoft-class-assignment-group-9/assets/146241058/51514ad9-6989-4b7a-b8c0-e11dccfb6c45" width="500">
 
 After performing a `git merge feature` (assuming that the current checked out branch is **dev**), merging
-**feature** into **dev** will result on a fast-forward merge.
+**feature** into **dev** will result on a fast-forward merge as shown on the next figure.
  
 <img src="https://github.com/odsoft-group-9/odsoft-class-assignment-group-9/assets/146241058/0c300655-6f5c-43b1-b8b2-7c7c502f2bb3" width="500">
 
